@@ -17,7 +17,7 @@ lyrics = { path = "../lyrics" }
 # What a track sounds like and what the wave needs to know about it (stage 10).
 mood = { path = "../mood" }
 # `bundled` compiles SQLite with FTS5, so search works the same on every platform.
-rusqlite = { version = "0.40.2", features = ["bundled"] }
+rusqlite = { version = "0.44.0", features = ["bundled"] }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 thiserror = "2"
@@ -25,7 +25,7 @@ log = "0.4"
 
 [dev-dependencies]
 tempfile = "3"
-lofty = "0.25.4"
+lofty = "0.26.0"
 # Makes test images (already in the tree through `media`).
 image = { version = "0.25.10", default-features = false, features = ["png", "jpeg"] }
 

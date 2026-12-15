@@ -11,7 +11,7 @@ publish = false
 
 [dependencies]
 lyrics = { path = "../lyrics" }
-lofty = "0.25.4"
+lofty = "0.26.0"
 # Only the decoders covers actually use, plus the JPEG encoder for backdrop thumbnails.
 image = { version = "0.25.10", default-features = false, features = ["jpeg", "png", "webp"] }
 serde = { version = "1", features = ["derive"] }
