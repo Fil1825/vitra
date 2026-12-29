@@ -20,7 +20,7 @@ url = "2.5"
 # Already in the tree via Tauri (Info.plist handling): the Music app's XML export is a plist.
 plist = { version = "1.10", default-features = false }
 # Already in the tree via plist: XSPF playlists.
-quick-xml = "0.42"
+quick-xml = "0.43"
 
 [lints]
 workspace = true
